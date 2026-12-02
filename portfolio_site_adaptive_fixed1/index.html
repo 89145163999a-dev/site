@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#172b3e">
+  <meta name="description" content="Портфолио графического дизайнера Алисы Смолковской. Айдентика, упаковка, полиграфия и визуальные концепции.">
+  <title>Портфолио — Алиса Смолковская</title>
+  <link rel="preload" as="image" href="assets/index.webp">
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: #e9dbb9; }
+    body { margin: 0; min-height: 100vh; background: #e9dbb9; }
+    .page { position: relative; width: min(100%, 1440px); margin: 0 auto; line-height: 0; }
+    .page img { display: block; width: 100%; height: auto; }
+    .hotspot {
+      position: absolute; display: block; z-index: 2;
+      background: transparent; border: 0; border-radius: 2px;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .hotspot:focus-visible {
+      outline: 3px solid #172b3e;
+      outline-offset: 2px;
+      background: rgba(255,255,255,.16);
+    }
+    .hotspot {
+      touch-action: manipulation;
+      min-height: 44px;
+      -webkit-tap-highlight-color: rgba(23,43,62,.12);
+    }
+    /* Small text links get a real touch target without changing the artwork. */
+    .email, .telegram { transform: translateY(-50%); }
+    @media (max-width: 600px) {
+      .home-work, .home-about, .home-contact {
+        min-height: 44px;
+        width: 10%;
+      }
+      .home-work { left: 64%; }
+      .home-about { left: 76%; }
+      .home-contact { left: 88%; }
+      .email, .telegram { min-height: 44px; }
+      .card-coffee, .card-cheetah, .card-sugar, .card-editorial {
+        min-height: 44px;
+      }
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .hotspot:hover { background: rgba(255,255,255,.035); }
+    }
+    .home-work { left: 69%; top: 0; width: 9%; height: .8%; }
+    .home-about { left: 78%; top: 0; width: 9%; height: .8%; }
+    .home-contact { left: 87%; top: 0; width: 10%; height: .8%; }
+    .card-coffee { left: 10.8%; top: 29%; width: 36%; height: 10.5%; }
+    .card-cheetah { left: 51.5%; top: 29%; width: 34.5%; height: 12.5%; }
+    .card-sugar { left: 10.8%; top: 40%; width: 34.5%; height: 10.5%; }
+    .card-editorial { left: 51.5%; top: 40%; width: 34.5%; height: 12.5%; }
+    .email { left: 4.3%; top: 92%; width: 33%; height: 1.5%; }
+    .telegram { left: 4.3%; top: 93%; width: 33%; height: 1.5%; }
+    .to-top { right: 3%; bottom: .1%; width: 12%; height: 1.2%; }
+    .project-back { left: 3.8%; bottom: .1%; width: 18%; height: 1.2%; }
+    .project-home { right: 3%; bottom: .1%; width: 18%; height: 1.2%; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <main class="page" aria-label="Портфолио Алисы Смолковской">
+    <img src="assets/index.webp" alt="Портфолио: избранные проекты, информация о дизайнере, направления работы и контакты">
+    <a class="hotspot home-work" href="#projects" aria-label="Перейти к работам"></a>
+    <a class="hotspot home-about" href="#about" aria-label="Перейти к разделу обо мне"></a>
+    <a class="hotspot home-contact" href="#contacts" aria-label="Перейти к контактам"></a>
+    <a class="hotspot card-coffee" href="coffee.html" aria-label="Открыть проект Кофе с дозой приключений"></a>
+    <a class="hotspot card-cheetah" href="cheetah.html" aria-label="Открыть проект Гепард Системы"></a>
+    <a class="hotspot card-sugar" href="sugar.html" aria-label="Открыть проект Сахарный парад"></a>
+    <a class="hotspot card-editorial" href="editorial.html" aria-label="Открыть проект Многостраничный дизайн"></a>
+    <a class="hotspot email" href="mailto:alisax.smolka@mail.ru" aria-label="Написать на электронную почту"></a>
+    <a class="hotspot telegram" href="https://t.me/Work_ac_Ali" target="_blank" rel="noopener" aria-label="Открыть Telegram"></a>
+    <a class="hotspot to-top" href="#" aria-label="Наверх"></a>
+    <span id="projects" style="position:absolute;top:26.3%;left:0;width:1px;height:1px"></span>
+    <span id="about" style="position:absolute;top:56%;left:0;width:1px;height:1px"></span>
+    <span id="contacts" style="position:absolute;top:81.8%;left:0;width:1px;height:1px"></span>
+  </main>
+</body>
+</html>
